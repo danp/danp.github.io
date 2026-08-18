@@ -324,7 +324,6 @@
       color: var(--muted);
       font-size: 0.95rem;
       font-weight: 850;
-      text-transform: uppercase;
       letter-spacing: 0;
     }
 
@@ -408,7 +407,7 @@
         </div>
         <div class="info-block">
           <h3>Location and contact</h3>
-          <p>Halifax Mainland Common between Cogswell Street and Bell Road. Front desk: <a href="tel:+19024901302">902-490-1302</a>.</p>
+          <p>Halifax Mainland Commons between Cogswell Street and Bell Road. Front desk: <a href="tel:+19024901302">902-490-1302</a>.</p>
         </div>
         <div class="info-block">
           <h3>Accessibility</h3>
@@ -416,7 +415,7 @@
         </div>
         <div class="info-block full">
           <h3>Holiday note</h3>
-          <p>For Canada Day, and Natal Day, and Labour Day, HRM has not posted official schedules but this page makes assumptions based on what has happened in the past. Check with the front desk or pool staff. Hopefully HRM publish official holiday schedules in the future.</p>
+          <p>For Canada Day, and Natal Day, and Labour Day, HRM has not posted official schedules but this page makes assumptions based on what has happened in the past. Check with the front desk or pool staff. Hopefully HRM will publish official holiday schedules in the future.</p>
         </div>
       </div>
     </section>
@@ -429,8 +428,8 @@
   </footer>
 
   <script>
-    const OFFICIAL_URL = "https://www.halifax.ca/parks-recreation/programs-activities/swimming/supervised-beaches-outdoor-pools-splash-pads/halifax";
-    const TZ = "America/Halifax";
+    const officialUrl = "https://www.halifax.ca/parks-recreation/programs-activities/swimming/supervised-beaches-outdoor-pools-splash-pads/halifax";
+    const halifaxTimeZone = "America/Halifax";
     const params = new URLSearchParams(window.location.search);
 
     const schedules = [
@@ -515,7 +514,7 @@
 
     function dateInHalifax() {
       const parts = new Intl.DateTimeFormat("en-CA", {
-        timeZone: TZ,
+        timeZone: halifaxTimeZone,
         year: "numeric",
         month: "2-digit",
         day: "2-digit",
