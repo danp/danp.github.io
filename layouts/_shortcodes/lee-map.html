@@ -1,0 +1,12 @@
+{{- $clip := .Page.Resources.Get "lee.mp4" -}}
+{{- $poster := .Page.Resources.Get "lee.jpg" -}}
+<figure>
+  <video controls playsinline preload="none" width="1080" height="900"
+         style="display:block;width:100%;height:auto" poster="{{ $poster.RelPermalink }}"
+         aria-label="Power outages in Halifax Regional Centre during Lee, September 16 and 17, 2023"
+         aria-describedby="lee-caption">
+    <source src="{{ $clip.RelPermalink }}" type="video/mp4">
+    <a href="{{ $clip.RelPermalink }}">Download the outage map timelapse</a>
+  </video>
+  <figcaption id="lee-caption">Halifax Regional Centre outages during Lee, September 16 and 17, 2023. Each dot represents an outage and its size indicates customers affected. Shading shows reported outage areas.</figcaption>
+</figure>
