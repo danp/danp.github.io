@@ -1,5 +1,6 @@
 ---
 title: "Making the Halifax sidewalk snow clearing map people want"
+summary: "How I made a map that makes it easier to see when sidewalks and bikeways will be cleared."
 date: 2025-02-23T13:12:32-04:00
 ---
 

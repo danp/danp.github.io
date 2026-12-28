@@ -1,0 +1,10 @@
+{{ if gt .Paginator.TotalPages 1 }}
+  <nav class="paginator" aria-label="Pagination">
+    {{ with .Paginator.Next }}
+      <a href="{{ .URL }}">« Older posts</a>
+    {{ end }}
+    {{ with .Paginator.Prev }}
+      <a class="newer" href="{{ .URL }}">Newer posts »</a>
+    {{ end }}
+  </nav>
+{{ end }}

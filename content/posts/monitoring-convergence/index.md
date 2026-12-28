@@ -19,7 +19,7 @@ throughput, latency, and error rate.
 
 Here are a few methods I like to use.
 
-# Age of last tick
+## Age of last tick
 
 If a system is meant to tick on a regular interval, an "age of last tick" metric can be useful.
 Plotting it for a system that ticks every 5 minutes might look like:
@@ -43,7 +43,7 @@ the plot might change to:
 
 It's pretty clear by 12:30 that something is amiss and that it recovered around 12:50.
 
-# Age of work to be done
+## Age of work to be done
 
 It's common for the tick process to not do all the work but only
 to discover new work to be done by some other part of the system.
@@ -75,7 +75,7 @@ Depending on the system, this may indicate there's trouble keeping up with
 the discovered work.
 That could be due to resource contention, encountered errors, or something else.
 
-# Worst cases
+## Worst cases
 
 The system may have 5 sub-systems each doing their own ticking, working, etc.
 
@@ -87,7 +87,7 @@ those to the worst case in the monitoring stack perhaps that's good enough.
 But for some work that can't be known or named ahead of time it can be helpful for
 the system itself to summarize locally.
 
-# Why I like these
+## Why I like these
 
 I like these methods since they usually represent a context-independent view
 of how far off things are.

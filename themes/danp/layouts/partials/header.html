@@ -1,0 +1,18 @@
+<a class="name" href="{{ site.Home.RelPermalink }}">
+  <span aria-hidden="true">›</span> {{ site.Title }}
+</a>
+<nav aria-label="Social links and feed">
+  {{ range site.Params.links }}
+    {{ range .link }}
+      <a href="{{ .href }}"
+         {{ with .rel }}rel="{{ . }}"{{ end }}
+         {{ if .new_tab }}target="_blank"{{ end }}
+         {{ if .smart_email_link }}class="email-hook" id="about-email" title="Click to show email"{{ end }}>
+        {{- .name -}}
+      </a>
+    {{ end }}
+  {{ end }}
+  {{ with site.Home.OutputFormats.Get "RSS" }}
+    <a href="{{ .RelPermalink }}">RSS</a>
+  {{ end }}
+</nav>

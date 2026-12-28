@@ -1,5 +1,6 @@
 ---
 title: "Better GitHub Actions caching for Go"
+summary: "Finding out why CI was slow for our Go project at work and making it faster."
 date: 2025-02-18T12:23:45-04:00
 ---
 

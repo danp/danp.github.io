@@ -56,7 +56,7 @@ The response is meant to look something like:
 Usually this would change based on the `resource` query parameter.
 If I wanted a setup just for my lone user, could I return a static response?
 
-# Setting up Mastodon
+## Setting up Mastodon
 
 First, I got Mastodon set up.
 This is not an exhaustive guide to setting up Mastodon,
@@ -122,7 +122,7 @@ RAILS_ENV=production bin/tootctl accounts create danp \
 
 Everything seemed to be working!
 
-# But what about WebFinger?
+## But what about WebFinger?
 
 Next, I knew I had to figure out WebFinger requests to danp.net.
 
@@ -160,7 +160,7 @@ This makes any request to `https://danp.net/.well-known/webfinger` (regardless o
 
 Should be fine, right? Everything seemed to be working!
 
-# The octodon.social mystery
+## The octodon.social mystery
 
 I was able to find and follow many folks.
 But then I noticed none of my searches for folks on [octodon.social](https://octodon.social/) worked.
@@ -242,7 +242,7 @@ Then I could place two static files and return the right thing.
 
 Since it uses a query param this isn't possible without some HTTP server intelligence.
 
-# Conclusion
+## Conclusion
 
 It seems like I've achieved my goals.
 My handle is `danp@danp.net`,

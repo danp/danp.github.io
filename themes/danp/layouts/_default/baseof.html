@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+  <head>
+    {{ partial "head.html" . }}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      {{- partial "header.html" . -}}
+    </header>
+    <main id="main" tabindex="-1">
+      {{- block "main" . }}{{- end }}
+    </main>
+    {{ with .Param "email" }}
+    {{ $js := resources.Get "js/danp.js" | resources.Minify }}
+    <script>
+      const emailId = atob({{ . | base64Encode }});
+    </script>
+    <script src="{{ $js.RelPermalink }}"></script>
+    {{ end }}
+    <script data-goatcounter="https://s.danp.net/count" async src="//s.danp.net/count.js"></script>
+  </body>
+</html>

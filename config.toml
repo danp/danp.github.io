@@ -1,20 +1,19 @@
 baseURL = "https://danp.net/"
-languageCode = "en-us"
+locale = "en-US"
 title = "Dan Peterson"
-theme = "rocinante-danp"
+theme = "danp"
 
 [markup]
   [markup.highlight]
-    style = "xcode"
+    noClasses = false
     tabWidth = 2
 
 [author]
   name = "Dan Peterson"
 
 [params]
-  about = """
-Hi, I'm Dan. Usually danp.
-"""
+  about = "Hi, I'm Dan."
+  aside = "Usually danp."
 
   [[params.links]]
     [[params.links.link]]

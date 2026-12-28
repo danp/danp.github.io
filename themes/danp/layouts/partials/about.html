@@ -1,0 +1,4 @@
+<h1 class="intro">
+  {{ site.Params.about | .RenderString }}
+  {{ with site.Params.aside }}<span>{{ . }}</span>{{ end }}
+</h1>

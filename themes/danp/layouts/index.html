@@ -1,0 +1,11 @@
+{{ define "main" }}
+  {{ $posts := where site.RegularPages "Type" "in" site.Params.mainSections }}
+  {{ $paginator := .Paginate $posts }}
+  {{ if eq $paginator.PageNumber 1 }}
+    {{ partial "about.html" . }}
+  {{ else }}
+    <h1>Posts</h1>
+  {{ end }}
+  {{ partial "listcontent.html" . }}
+  {{ partial "pagination.html" . }}
+{{ end }}

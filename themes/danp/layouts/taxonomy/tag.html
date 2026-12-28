@@ -1,0 +1,5 @@
+{{ define "main" }}
+  <h1><a href="{{ (site.GetPage "/tags").RelPermalink }}">Tags</a> / {{ .Title }}</h1>
+  {{ partial "listcontent.html" . }}
+  {{ partial "pagination.html" . }}
+{{ end }}

@@ -1,0 +1,20 @@
+{{ if gt .Paginator.PageNumber 1 }}
+  <p>Page {{ .Paginator.PageNumber }}</p>
+{{ end }}
+{{ range .Paginator.Pages }}
+  <article class="post-list">
+    {{ if eq .Type "photos" }}
+      <div class="album">{{ .Params.display_date }} {{ .Params.location }}</div>
+    {{ else }}
+      {{ partial "date.html" . }}
+    {{ end }}
+    <div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p>{{ .Summary | plainify | htmlUnescape | truncate 155 }}</p>
+      {{ if and (eq .Type "photos") .Params.banner }}
+        {{ $image := (.Resources.GetMatch .Params.banner).Resize "700x q100" }}
+        <a href="{{ .RelPermalink }}"><img src="{{ $image.RelPermalink }}" alt="{{ .Title }}"></a>
+      {{ end }}
+    </div>
+  </article>
+{{ end }}

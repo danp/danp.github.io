@@ -1,9 +1,10 @@
 ---
 title: macOS DNS resolving change in Go 1.20
+summary: "Starting in Go 1.20, DNS lookups when running on macOS will be done via the system instead of via Go’s built-in resolver."
 date: "2022-11-08"
 ---
 
-# Summary
+## Summary
 
 Starting in Go 1.20[^1], DNS lookups when running on macOS will be done via the system instead of via Go's built-in resolver.
 That's even when cgo is not available, such as when cross-compiling from Linux.
@@ -13,7 +14,7 @@ It should also make it easier for developers of those tools as building on macOS
 
 [^1]: Unless something changes before the 1.20 release, of course.
 
-# The problem
+## The problem
 
 When a Go program does something like:
 
@@ -49,7 +50,7 @@ These differences have led to a number of Go issues and discussions over the yea
 
 These manifest as surprising behavior for users, such as [these issues in projects](https://github.com/golang/go/issues/12524#issuecomment-1287547959).
 
-# The change
+## The change
 
 In [CL 446178](https://go.dev/cl/446178), Go was changed to use the system directly when resolving.
 This is done even when cgo is not available by making the necessary syscalls directly.
@@ -59,7 +60,7 @@ A similar technique is already used by the Go runtime and [to do some certificat
 This addresses issue 12524 above since always using the system to resolve means `/etc/resolver` will be considered.
 It means all those other ways of configuring DNS are now considered, too, even when cgo is not available.
 
-# Seeing it in action
+## Seeing it in action
 
 This little program looks up a host on my [tailnet](https://tailscale.com/kb/1136/tailnet/).
 Using just the name `l1` relies on the system being used to resolve since the configuration to make it work is outside `/etc/resolv.conf`.
@@ -110,7 +111,7 @@ You can try it yourself now with [gotip](https://pkg.go.dev/golang.org/dl/gotip)
 
 [^2]: And [CL 448020](https://go.dev/cl/448020), which I discovered was needed as part of writing this post.
 
-# Conclusion
+## Conclusion
 
 I hope this resolves some long-standing confusion around macOS and DNS.
 

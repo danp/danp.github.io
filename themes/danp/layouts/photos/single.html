@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <article class="post">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.display_date }} {{ .Params.location }}</p>
+    {{ .Content }}
+    <div class="photos">
+      {{ range .Resources.ByType "image" }}
+        {{ $pano := in .Name "Pano" }}
+        {{ $image := .Resize (cond $pano "700x q100" "350x q100") }}
+        <a href="{{ .RelPermalink }}" {{ if $pano }}class="full-size"{{ end }}>
+          <img src="{{ $image.RelPermalink }}" alt="{{ .Title }}">
+        </a>
+      {{ end }}
+    </div>
+    {{ with .Params.footer }}<p><em>{{ . }}</em></p>{{ end }}
+    {{ partial "tags.html" . }}
+  </article>
+{{ end }}

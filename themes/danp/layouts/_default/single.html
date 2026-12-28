@@ -1,0 +1,10 @@
+{{ define "main" }}
+  <article class="post">
+    <a href="{{ site.Home.RelPermalink }}">‹ All posts</a>
+    <h1>{{ .Title }}</h1>
+    {{ partial "date.html" . }}
+    {{ .Content }}
+    {{ partial "tags.html" . }}
+    <a href="{{ site.Home.RelPermalink }}">‹ All posts</a>
+  </article>
+{{ end }}

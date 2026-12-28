@@ -1,0 +1,5 @@
+{{ with .GetTerms "tags" }}
+  <nav aria-label="Tags">
+    {{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  </nav>
+{{ end }}
