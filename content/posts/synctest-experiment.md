@@ -1,5 +1,6 @@
 ---
 title: "Coming in Go 1.24: testing/synctest experiment for time and concurrency testing"
+description: "A look at how Go’s experimental testing/synctest package lets you test concurrent code without waiting for real time to pass."
 date: 2024-12-08T09:01:58-04:00
 ---
 

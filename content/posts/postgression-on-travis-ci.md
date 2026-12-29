@@ -1,5 +1,6 @@
 ---
 title: Using postgression on Travis CI
+description: "How I used postgression to run tests on Travis CI that needed PostgreSQL 9.2’s JSON data type."
 date: "2013-05-12"
 aliases:
 - /2013/05/12/postgression-on-travis-ci.html

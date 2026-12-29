@@ -1,5 +1,7 @@
 ---
 title: "Field Test Mode"
+description: "My iPhone showed full bars, but calls kept failing. I used Field Test Mode to see what was going on."
+images: ["bad.png"]
 date: 2024-11-18T17:37:08-04:00
 ---
 

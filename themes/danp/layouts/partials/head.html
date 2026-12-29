@@ -3,6 +3,11 @@
 
 <title>{{ if ne .Title .Site.Title }}{{ .Title }} · {{ end }}{{ .Site.Title }}</title>
 
+{{ if and .IsPage (eq .Section "posts") }}
+  {{ partial "opengraph.html" . }}
+  {{ partial "twitter_cards.html" . }}
+{{ end }}
+
 {{ $style := resources.Get "css/danp.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" />
 

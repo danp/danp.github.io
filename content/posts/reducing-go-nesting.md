@@ -1,5 +1,6 @@
 ---
 title: Reducing nesting in Go functions with early returns
+description: "A before-and-after example from Heroku showing how returning early can make Go error handling easier to follow."
 date: "2015-11-02"
 aliases:
 - /2015/11/02/reducing-go-nesting.html

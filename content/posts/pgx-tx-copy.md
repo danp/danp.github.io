@@ -1,5 +1,6 @@
 ---
 title: "pgx, database/sql transactions, and COPY"
+description: "How we kept using PostgreSQL’s COPY inside database/sql transactions when we switched from lib/pq to pgx."
 date: 2025-02-02T14:01:32-04:00
 ---
 

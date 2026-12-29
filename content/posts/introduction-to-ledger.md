@@ -1,5 +1,6 @@
 ---
 title: Introduction to Ledger
+description: "How I use Ledger and a plain text journal to track my finances in Canadian and US dollars."
 date: "2011-08-28"
 aliases:
 - /2011/08/28/introduction-to-ledger.html

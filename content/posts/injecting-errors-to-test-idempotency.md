@@ -1,5 +1,6 @@
 ---
 title: Injecting errors to test idempotency
+description: "How I tested whether retrying a failed operation could leave extra network interfaces behind at Heroku."
 date: "2016-02-24"
 aliases:
 - /2016/02/24/injecting-errors-to-test-idempotency.html

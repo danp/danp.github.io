@@ -1,5 +1,7 @@
 ---
 title: "Monitoring convergence"
+description: "How I use the time since the last tick and the age of unfinished work to spot systems that are falling behind."
+images: ["tick-trouble.png"]
 date: "2022-11-20"
 ---
 

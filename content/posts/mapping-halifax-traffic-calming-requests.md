@@ -1,5 +1,7 @@
 ---
 title: "Mapping Halifax Traffic Calming Requests"
+description: "How I turned Halifax’s list of 282 approved traffic calming requests into a map, one street segment at a time."
+images: ["/images/mapping-halifax-traffic-calming-requests/completed-map.png"]
 date: 2021-03-03T12:00:00Z
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Transportation and mental health"
+images: ["icy-commons.jpeg"]
 summary: "My letter to Mayor Andy Fillmore and councillors about the mental health impacts of getting around Halifax."
 date: 2025-02-27T12:38:49-04:00
 ---

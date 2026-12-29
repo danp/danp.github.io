@@ -1,5 +1,6 @@
 ---
 title: "Six years of scraping Nova Scotia Power outages"
+images: ["outage-heatmap.png"]
 summary: "A look at some historical outage data, six years on."
 date: 2026-12-29
 ---

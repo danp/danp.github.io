@@ -1,5 +1,6 @@
 ---
 title: My Mastodon setup
+description: "How I use danp@danp.net as my Mastodon handle while hosting danp.net on GitHub Pages and running Mastodon elsewhere."
 date: "2022-11-13"
 ---
 
