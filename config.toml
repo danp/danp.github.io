@@ -13,7 +13,7 @@ theme = "danp"
 
 [params]
   about = "Hi, I'm Dan."
-  aside = "Usually danp."
+  aside = "I like Go, systems, data, utility cycling, civic tech, and more."
 
   [[params.links]]
     [[params.links.link]]

@@ -60,8 +60,21 @@ nav a, .name, .post > a { display: inline-flex; min-height: 44px; align-items: c
 h1, h2, h3 { color: var(--ink); line-height: 1.16; text-wrap: pretty; letter-spacing: -.025em }
 h1, h2 { font-weight: 650; text-wrap: balance }
 h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 2rem 0 }
-.intro { padding: 3.25rem 0; font-weight: 550; margin: 0 }
-.intro span { color: var(--link) }
+.intro {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .5rem 1.75rem;
+  padding: 3.25rem 0;
+}
+.intro img { grid-row: span 2; align-self: center; border-radius: 50% }
+.intro h1 { margin: 0; align-self: center; font-weight: 550 }
+.intro p {
+  margin: 0;
+  color: var(--link);
+  font-size: clamp(1.25rem, 3vw, 1.625rem);
+  line-height: 1.35;
+  text-wrap: balance;
+}
 .post-list {
   display: grid;
   grid-template-columns: 8.5rem 1fr;
@@ -101,8 +114,9 @@ th, td { text-align: left; padding: .25em; border: 1px solid var(--rule) }
 
 @media (max-width: 44rem) {
   .masthead { padding: 1rem 0 .75rem; flex-direction: column; align-items: start }
-  .intro { padding: 2rem 0 }
-  .intro span { display: block }
+  .intro { padding: 2rem 0; gap: 1rem }
+  .intro img { grid-row: auto; width: 4rem }
+  .intro p { grid-column: 1 / -1 }
   .post-list { display: block; padding: 1.5rem 0 }
   .post-list time { display: block; margin: 0 0 .5rem }
 }
