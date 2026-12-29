@@ -1,6 +1,6 @@
 ---
 title: "Transportation and mental health"
-summary: "My letter to Mayor Andy Fillmore and councillors about how our transportation system affects the mental health of people walking, cycling and taking transit."
+summary: "My letter to Mayor Andy Fillmore and councillors about the mental health impacts of getting around Halifax."
 date: 2025-02-27T12:38:49-04:00
 ---
 
